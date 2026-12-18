@@ -11,26 +11,26 @@ class Kindling < Formula
   license "Apache-2.0"
 
   # Bump per release (bare version, no leading "v").
-  version "0.5.0"
+  version "0.5.1"
 
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/eddacraft/kindling/releases/download/v#{version}/kindling-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "08be1b3607f6aad5b214ce6faf77041d94fdd3b14649aa1fe2239b1b869ba489"
+      sha256 "86c11d33b867b5a7116fdf9328fcdf064c94f135bdeedd486982a429d4a5c6d7"
     end
     if Hardware::CPU.intel?
       url "https://github.com/eddacraft/kindling/releases/download/v#{version}/kindling-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "be56ccd057632d3000444f204b363112ab88c07c251eeeacadb4bfc774a2dd72"
+      sha256 "38fc94f5f0e613df75daf1890b5d2a8c1be9994f966648c88d5db19f43345662"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/eddacraft/kindling/releases/download/v#{version}/kindling-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "aa29c9ac092c7a2f31b6c9dd964c4c1af86efa9d4c68616a07fdb0a4c2519abd"
+      sha256 "eeeb930675ec2a05b3e818051f2114ffd1575a0c0778a09a634f2889b1656ae3"
     end
     if Hardware::CPU.intel?
       url "https://github.com/eddacraft/kindling/releases/download/v#{version}/kindling-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7e35aac6ba1f9d31f03a03bff20bd20aa0eb833ba046b9fc3e03a28b94c5ca00"
+      sha256 "5595bd5a8773e94b902c43be9d2584475cf8932bbcf84654666457a48c48ee0d"
     end
   end
 
